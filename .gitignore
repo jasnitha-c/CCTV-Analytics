@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+runs/
+output*.mp4
+*.mp4
+*.avi
+*.mov
+*.pt
+*.pth
